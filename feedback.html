@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Feedback Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    .form-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+      
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      width: 350px;
+      border: 2px solid #003366;
+      padding: 20px;
+    }
+
+    .label {
+      text-align: left;
+      margin-top: 10px;
+    }
+
+    input, textarea {
+
+      padding: 6px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: vertical;
+      max-width: 100%;
+      min-height: 80px;
+    }
+
+    h2 {
+      color: #003366;
+      text-align: center;
+    }
+
+    .subheading {
+      text-align: center;
+      font-weight: bold;
+    }
+    #button{
+        padding: 8px 12px;
+        background-color: #003366;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+    #sem1, #sem3, #sem5, #sem7 {
+      margin-right: 5px;
+    }
+  </style>
+</head>
+<body>
+    <header style="text-align: center; padding: 30px; background-color: #ffffff; ">
+        <img src="topbar.png" alt="College Logo" width="100%" />
+  <h2>Feedback</h2>
+  <div class="form-container">
+    <div class="subheading">Pls provide your feedback here</div><br>
+    <form>
+      
+      <label class="label" for="name">Name:</label>
+      <input type="text" id="name" name="Name" required><br>
+
+      <label class="label" for="email">Email:</label>
+      <input type="email" id="email" name="Email" required><br>
+
+      <label class="label" for="dep">Department:</label>
+      <select id="dep" name="Department" style="padding: 7px;">
+        <option value="">Select Department</option>
+        <option value="CSE">Computer Science and Engineering</option>
+        <option value="ECE">Electronics and Communication Engineering</option>
+        <option value="EEE">Electrical and Electronics Engineering</option>
+        <option value="ME">Mechanical Engineering</option>
+        <option value="AI">Artificial Intelligence and Data Science</option>
+        <option value="ECS">Electronics and Computer Science</option>
+      </select><br>
+
+      <label class="label">Semester:</label>
+<div style="display: flex; flex-direction: column; text-align: left;">
+  <label><input type="radio" name="Semester" value="1"> 1</label><br>
+  <label><input type="radio" name="Semester" value="2"> 2</label><br>
+  <label><input type="radio" name="Semester" value="3"> 3</label><br>
+  <label><input type="radio" name="Semester" value="4"> 4</label><br>
+  <label><input type="radio" name="Semester" value="5"> 5</label><br>
+  <label><input type="radio" name="Semester" value="6"> 6</label><br>
+  <label><input type="radio" name="Semester" value="7"> 7</label><br>
+  <label><input type="radio" name="Semester" value="8"> 8</label><br>
+</div><br>
+
+  <label class="label">Areas of Feedback:</label>
+<div style="display: flex; flex-direction: column; text-align: left;">
+  <label><input type="checkbox" name="area" value="Teaching"> Teaching</label>
+  <label><input type="checkbox" name="area" value="Infrastructure"> Infrastructure</label>
+  <label><input type="checkbox" name="area" value="Labs"> Labs</label>
+  <label><input type="checkbox" name="area" value="Library"> Library</label>
+  <label><input type="checkbox" name="area" value="Other"> Other</label>
+</div>
+<br>
+
+      <label class="label" for="feedback">Feedback:</label>
+      <textarea id="feedback" name="Feedback" required></textarea>
+      
+      <input type="submit" value="Submit" id="button">
+    </form>
+  </div>
+
+</body>
+
+</html>
+
