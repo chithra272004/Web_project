@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">   
+<head>
+  <meta charset="UTF-8" />
+  <title>Register - College of Engineering Perumon</title>
+</head>
+<body>
+    <h1>Registration form</h1>
+    <form action="submit_reg.php" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="dep">Department:</label><br>
+      <select id="dep" name="Department" style="padding: 7px;">
+        <option value="">Select Department</option>
+        <option value="CSE">Computer Science and Engineering</option>
+        <option value="ECE">Electronics and Communication Engineering</option>
+        <option value="EEE">Electrical and Electronics Engineering</option>
+        <option value="ME">Mechanical Engineering</option>
+        <option value="AI">Artificial Intelligence and Data Science</option>
+        <option value="ECS">Electronics and Computer Science</option>
+      </select><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
